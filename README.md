@@ -8,7 +8,7 @@
 
 ## التحميل
 
-### [⬇️ حمّل اللعبة لويندوز](https://github.com/ytmd-team/hisn-aldhalam-download/releases/latest/download/HisnAldhalam-Windows.zip)
+### [⬇️ حمّل اللعبة لويندوز](https://github.com/ytmd-team/hisn-aldhalam-download/releases/latest/download/HisnAldhalam-v0.5-preview4-Windows.zip)
 
 الحجم 180 ميجا تقريبا، ومجانية. هذي نسخة تجريبية، واللعبة لسا تحت التطوير.
 
