@@ -4,9 +4,9 @@
 
 ![اللعبة على شاشة Steam Deck](images/steam-deck.jpg)
 
-### [⬇️ حمّل اللعبة لجهاز Steam Deck](https://github.com/ytmd-team/hisn-aldhalam-download/releases/download/v0.20/HisnAldhalam-v0.20-SteamDeck.tar.gz)
+### [⬇️ حمّل اللعبة لجهاز Steam Deck](https://github.com/ytmd-team/hisn-aldhalam-download/releases/download/v0.21/HisnAldhalam-v0.21-SteamDeck.tar.gz)
 
-النسخة 0.20، والحجم 240 ميجابايت تقريبًا. تعمل على الجهاز مباشرة، ولا تحتاج إلى Proton. افتح هذه الصفحة من متصفح الجهاز نفسه، واتبع الخطوات بالترتيب. تفعلها مرة واحدة فقط.
+النسخة 0.21، والحجم 240 ميجابايت تقريبًا. تعمل على الجهاز مباشرة، ولا تحتاج إلى Proton. افتح هذه الصفحة من متصفح الجهاز نفسه، واتبع الخطوات بالترتيب. تفعلها مرة واحدة فقط.
 
 ## التثبيت
 
