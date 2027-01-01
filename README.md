@@ -8,7 +8,9 @@
 
 ## التحميل
 
-### [⬇️ حمّل اللعبة لويندوز](https://github.com/ytmd-team/hisn-aldhalam-download/releases/download/Hisn/HisnAldhalam-v0.15-Windows.zip)
+### [⬇️ حمّل اللعبة لويندوز](https://github.com/ytmd-team/hisn-aldhalam-download/releases/download/v0.21%282%29/HisnAldhalam-v0.21-Windows-Online.zip)
+
+### [🎮 نسخة Steam Deck وخطواتها](steam-deck.md)
 
 ### [⬇️ حمّل اللعبة لماك (نسخة أقدم)](https://github.com/ytmd-team/hisn-aldhalam-download/releases/download/v0.10/HisnAldhalam-v0.10-Mac.zip)
 
@@ -21,8 +23,6 @@
 3. افتح المجلد الجديد، واضغط مرتين على `HisnAldhalam.exe`.
 
 إذا ظهر لك تحذير أزرق، فاضغط «مزيد من المعلومات»، ثم «تشغيل على أي حال». يظهر التحذير لأن اللعبة جديدة وليس لها توقيع رسمي.
-
-إذا لم تفتح اللعبة، فشغّل الملف الثاني في المجلد نفسه: `HisnAldhalam-Direct3D.bat`.
 
 ## كيف تشغّلها على ماك
 
